@@ -1,0 +1,6 @@
+.*
+!.gitignore
+!.prettierrc
+!.vscode
+!.github
+!.claude
