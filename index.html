@@ -1,103 +1,75 @@
 <!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>site debloquer</title>
-    <style>
-        body {
-            margin: 0;
-            background: #141b20;
-            color: #f6f3e8;
-            font: 1rem/1.5 Verdana, sans-serif;
-        }
-        main {
-            max-width: 44rem;
-            margin: 0 auto;
-            padding: clamp(2rem, 9vw, 6rem) 1.25rem;
-        }
-        h1 {
-            margin: 0;
-            font: 700 clamp(2.5rem, 9vw, 5rem)/1 Georgia, serif;
-        }
-        h2 {
-            margin: 2rem 0 0;
-            font: 700 1.5rem/1.2 Georgia, serif;
-        }
-        ul {
-            display: grid;
-            gap: .75rem;
-            padding: 0;
-            list-style: none;
-        }
-        .mini-jeux {
-            grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
-        }
-        a {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: .75rem;
-            padding: 1rem;
-            border: 1px solid #526166;
-            border-left: .25rem solid #f4c76e;
-            background: #202a30;
-            color: inherit;
-            text-decoration: none;
-        }
-        a:hover { background: #2b3940; }
-        a:focus-visible { outline: 2px solid #f4c76e; outline-offset: 4px; }
-        a span { color: #f4c76e; }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141b20">
+  <title>Pixxel Zone — Jeux</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #141b20;
+      color: #f6f3e8;
+      font: 1rem/1.5 Verdana, sans-serif;
+    }
+    main {
+      width: min(100% - 2rem, 58rem);
+      margin: 0 auto;
+      padding: clamp(2rem, 8vw, 5rem) 0;
+    }
+    h1 {
+      margin: 0;
+      font: 700 clamp(2.5rem, 9vw, 5rem)/1 Georgia, serif;
+      letter-spacing: -.04em;
+    }
+    h2 { margin: 2rem 0 1rem; font: 700 1.5rem/1.2 Georgia, serif; }
+    p { color: #c5d0d2; }
+    ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+      gap: .85rem;
+      padding: 0;
+      list-style: none;
+    }
+    a {
+      display: flex;
+      min-height: 4.5rem;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      padding: 1rem;
+      border: 1px solid #526166;
+      border-left: .25rem solid #f4c76e;
+      border-radius: .35rem;
+      background: #202a30;
+      color: inherit;
+      text-decoration: none;
+      transition: background .15s ease, transform .15s ease;
+    }
+    a:hover { background: #2b3940; transform: translateY(-2px); }
+    a:focus-visible { outline: 2px solid #f4c76e; outline-offset: 4px; }
+    a span { color: #f4c76e; white-space: nowrap; }
+    .note { font-size: .85rem; color: #9eafb3; }
+  </style>
 </head>
 <body>
-    <main>
-        <h1>site debloquer</h1>
-        <p>Choisis un jeu pour commencer.</p>
-        <ul aria-label="Jeux disponibles">
-            <li><a href="subway-surfers.html"><strong>Subway Surfers</strong> <span>Jouer <span aria-hidden="true">→</span></span></a></li>
-            <li><a href="assets/games/hallomatch/docs/"><strong>Hallomatch</strong> <span>Jouer <span aria-hidden="true">→</span></span></a></li>
-        </ul>
-        <h2 id="mini-jeux">Mini-jeux</h2>
-        <ul class="mini-jeux" aria-labelledby="mini-jeux">
-            <li><a href="assets/games/simple-games/2048.html">2048</a></li>
-            <li><a href="assets/games/simple-games/asteroids.html">Asteroids</a></li>
-            <li><a href="assets/games/simple-games/bubble-shooter.html">Bubble Shooter</a></li>
-            <li><a href="assets/games/simple-games/car-dodge.html">Car Dodge</a></li>
-            <li><a href="assets/games/simple-games/breakout.html">Casse-briques</a></li>
-            <li><a href="assets/games/simple-games/color-match.html">Color Match</a></li>
-            <li><a href="assets/games/simple-games/minesweeper.html">Démineur</a></li>
-            <li><a href="assets/games/simple-games/doodle-jump.html">Doodle Jump</a></li>
-            <li><a href="assets/games/simple-games/flappy-bird.html">Flappy Bird</a></li>
-            <li><a href="assets/games/simple-games/frogger.html">Frogger</a></li>
-            <li><a href="assets/games/simple-games/helicopter.html">Helicopter</a></li>
-            <li><a href="assets/games/simple-games/maze.html">Labyrinthe</a></li>
-            <li><a href="assets/games/simple-games/lights-out.html">Lights Out</a></li>
-            <li><a href="assets/games/simple-games/memory-match.html">Memory</a></li>
-            <li><a href="assets/games/simple-games/tic-tac-toe.html">Morpion</a></li>
-            <li><a href="assets/games/simple-games/word-search.html">Mots mêlés</a></li>
-            <li><a href="assets/games/simple-games/nonogram.html">Nonogram</a></li>
-            <li><a href="assets/games/simple-games/pac-man.html">Pac-Man</a></li>
-            <li><a href="assets/games/simple-games/hangman.html">Pendu</a></li>
-            <li><a href="assets/games/simple-games/rock-paper-scissors.html">Pierre-feuille-ciseaux</a></li>
-            <li><a href="assets/games/simple-games/pong.html">Pong</a></li>
-            <li><a href="assets/games/simple-games/connect-four.html">Puissance 4</a></li>
-            <li><a href="assets/games/simple-games/sliding-puzzle.html">Puzzle coulissant</a></li>
-            <li><a href="assets/games/simple-games/simon-says.html">Simon</a></li>
-            <li><a href="assets/games/simple-games/snake.html">Snake</a></li>
-            <li><a href="assets/games/simple-games/space-invaders.html">Space Invaders</a></li>
-            <li><a href="assets/games/simple-games/whack-a-mole.html">Tape-taupe</a></li>
-            <li><a href="assets/games/simple-games/typing-test.html">Test de frappe</a></li>
-            <li><a href="assets/games/simple-games/reaction-test.html">Test de réflexes</a></li>
-            <li><a href="assets/games/simple-games/tetris.html">Tetris</a></li>
-        </ul>
-
-        <h2 id="nouveaux-jeux">Nouveaux jeux</h2>
-        <ul aria-labelledby="nouveaux-jeux">
-            <li><a href="games/gamedoh/index.html"><strong>GameDoh — Collection de jeux</strong> <span>Jouer →</span></a></li>
-            <li><a href="games/hexgl/index.html"><strong>HexGL — Course futuriste 3D</strong> <span>Jouer →</span></a></li>
-        </ul>
-    </main>
+  <main>
+    <h1>Pixxel Zone</h1>
+    <p>Choisis un jeu et lance ta partie.</p>
+    <h2 id="jeux">Jeux</h2>
+    <ul aria-labelledby="jeux">
+      <li><a href="subway-surfers.html"><strong>Subway Surfers</strong><span>Jouer →</span></a></li>
+      <li><a href="assets/games/hallomatch/docs/"><strong>Hallomatch</strong><span>Jouer →</span></a></li>
+      <li><a href="games/hexgl/index.html"><strong>HexGL</strong><span>Jouer →</span></a></li>
+      <li><a href="games/a-dark-room/index.html"><strong>A Dark Room</strong><span>Jouer →</span></a></li>
+      <li><a href="games/trigger-rally/index.html"><strong>Trigger Rally</strong><span>Jouer →</span></a></li>
+      <li><a href="https://openfront.io/" target="_blank" rel="noopener noreferrer"><strong>OpenFront</strong><span>Jouer ↗</span></a></li>
+      <li><a href="https://shapez.io/" target="_blank" rel="noopener noreferrer"><strong>shapez</strong><span>Jouer ↗</span></a></li>
+      <li><a href="https://alex.nisnevich.com/untrusted/" target="_blank" rel="noopener noreferrer"><strong>Untrusted</strong><span>Jouer ↗</span></a></li>
+    </ul>
+    <p class="note">Certains jeux s'ouvrent sur leur site officiel. Les autres sont hébergés dans Pixxel Zone.</p>
+  </main>
 </body>
 </html>
